@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    
+    /*background: linear-gradient(135deg, #1a0f0a, #3e1e0c);*/
+    background-image: url(converted\ -\ 2025-12-14T202559.854_large.jpg);
+    background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  
+    color: #ffd7b5;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ОСНОВНИЙ БЛОК */
+.box {
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #b85c38;
+    border-radius: 25px;
+    padding: 30px;
+    max-width: 650px;
+    width: 100%;
+    box-shadow: 0 0 40px rgba(193, 68, 14, 0.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #ff7849;
+    text-shadow: 0 0 15px #ff4500;
+}
+
+.sub {
+    font-size: 18px;
+    color: #e0b394;
+}
+
+/* СТАТИСТИКА */
+.player-stats {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: gold;
+    font-size: 19px;
+    border-top: 1px solid rgba(184, 92, 56, 0.3);
+    padding-top: 15px;
+}
+
+/* СІТКА КАРТОК */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #2d1a12;
+    border: 1px solid #b85c38;
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.name {
+    font-weight: bold;
+    color: #ffbc7a;
+    font-size: 19px;
+}
+
+.val {
+    font-size: 24px;
+    margin: 10px 0;
+    color: white;
+}
+
+/* Смужка прогресу */
+.bar {
+    background: #3d2a1c;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 1px solid #5c3726;
+}
+
+.fill {
+    background: #ff5e2c;
+    height: 100%;
+    transition: width 0.4s ease;
+}
+
+/* Велика кнопка додавання */
+.btn-plus {
+    width: 100%;
+    padding: 12px;
+    background: #5c3726;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 26px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #3a2116;
+}
+
+.btn-plus:hover:not(:disabled) {
+    background: #a04b28;
+}
+
+.btn-plus:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #3a2116;
+}
+
+.btn-plus:disabled {
+    background: #221510;
+    color: #44332a;
+    cursor: not-allowed;
+    opacity: 0.5;
+    box-shadow: none;
+}
+
+/* Екран програшу */
+.game-over {
+    text-align: center;
+    background: rgba(139, 0, 0, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    border: 2px solid gold;
+}
+
+.game-over.hidden {
+    display: none;
+}
+
+.btn-restart {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Журнал систем */
+.log {
+    margin-bottom: 35px;
+}
+
+.log-title {
+    margin-bottom: 12px;
+}
+
+.log-list {
+    background: #1f120a;
+    padding: 15px;
+    border-radius: 15px;
+    height: 110px;
+    overflow-y: auto;
+    font-size: 14px;
+    list-style: none;
+    border: 1px solid #5c3726;
+}
+
+.log-list li {
+    padding: 4px 0;
+    border-bottom: 1px solid rgba(139, 90, 60, 0.2);
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #8b5a3c;
+    margin-top: 20px;
+    line-height: 1.4;
+}
+
+/* Анімація трясіння для пошкоджених карток */
+@keyframes shake {
+    0% {
+        transform: translateX(3px);
+    }
+    50% {
+        transform: translateX(-3px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.shake {
+    animation: shake 0.2s ease-in-out;
+}

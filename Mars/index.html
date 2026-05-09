@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Марсіанська база</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <header>
+            <h1>🪐 МАРСІАНСЬКА БАЗА</h1>
+            <p class="sub">Система виживання «Червоний горизонт»</p>
+        </header>
+
+        <div class="player-stats">
+            <span id="playerLevel">Рівень: 1</span> | 
+            <span id="playerXP">Досвід: 0</span> XP
+        </div>
+
+        <main id="cards" class="cards"></main>
+
+        <div id="gameOverScreen" class="game-over hidden">
+            <h2>🚨 БАЗУ ВТРАЧЕНО!</h2>
+            <p>Ресурси вичерпано. Місія провалена.</p>
+            <button onclick="location.reload()" class="btn-restart">Спробувати ще раз</button>
+        </div>
+
+        <section class="log">
+            <h2 class="log-title">📋 Журнал систем</h2>
+            <ul id="logList" class="log-list">
+                <li>Ініціалізація...</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Стежте за показниками! Не допускайте повної зупинки життєзабезпечення бази.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
